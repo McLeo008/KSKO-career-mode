@@ -253,6 +253,7 @@ button.day-number:hover { background: var(--raised); } .day.today .day-number { 
 .event { display: block; font-size: 13px; line-height: 1.3; padding: 4px 7px; border-radius: 6px; border-left: 4px solid var(--kind); background: var(--raised); color: var(--text); text-decoration: none; overflow-wrap: anywhere; } a.event:hover { background: #1d4474; }
 .event small { display: block; color: var(--muted); } .event.cancelled { opacity: .6; }
 .event.training { --kind: #5fd39a; } .event.match { --kind: #ffffff; } .event.friendly { --kind: #8fc0f5; } .event.tournament { --kind: #f0b952; } .event.other { --kind: #c9a4f0; }
+.coach-day { font-size: 12px; line-height: 1.3; font-weight: 600; color: var(--warn); overflow-wrap: anywhere; } .coach-day.no { color: var(--error); }
 .legend { display: flex; flex-wrap: wrap; gap: 8px; } .month-title { text-transform: capitalize; font-size: 24px; }
 .review td { vertical-align: top; } .review td:nth-child(2) { width: 165px; } .review td:nth-child(3) { width: 170px; } .review td:nth-child(5) { width: 32%; } .review p { font-size: 14px; }
 .read-text { white-space: pre-wrap; font-size: 13px; color: var(--muted); max-height: 420px; overflow: auto; }
@@ -311,7 +312,7 @@ body.intro { display: block; }
   .board { grid-template-columns: minmax(0, 1fr); } .board .pitch { height: auto; aspect-ratio: 68 / 88; } .side { height: auto; overflow: visible; padding: 0; }
   .token { width: 84px; } .token .avatar, .ghost .avatar { width: 44px; height: 44px; font-size: 16px; } .token-name { font-size: 12px; padding: 1px 5px; }
   .tactic-cards { grid-template-columns: minmax(0, 1fr); } .tactic-card { grid-template-columns: 96px minmax(0, 1fr); }
-  .calendar { border-radius: 10px; } .weekday { padding: 6px 0; font-size: 12px; text-align: center; } .weekday span { display: none; } .day { min-height: 64px; padding: 2px; } .day .event { font-size: 10px; padding: 2px 3px; border-left-width: 3px; } .day button.day-number { min-height: 32px; }
+  .calendar { border-radius: 10px; } .weekday { padding: 6px 0; font-size: 12px; text-align: center; } .weekday span { display: none; } .day { min-height: 64px; padding: 2px; } .day .event { font-size: 10px; padding: 2px 3px; border-left-width: 3px; } .day button.day-number { min-height: 32px; } .day .coach-day { font-size: 10px; } .trainings :is(th, td) { padding-inline: 5px; }
 
   
   .cards, .cards tbody { display: block; } .cards thead { display: none; }
